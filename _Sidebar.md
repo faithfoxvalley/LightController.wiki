@@ -6,4 +6,6 @@ Scene Inputs\
 &emsp; [ProPresenter Input](https://github.com/austinvaness/LightController/wiki/ProPresenter-Input)\
 &emsp; [Animated Input](https://github.com/austinvaness/LightController/wiki/Animated-Input)\
 &emsp; [Debug Input](https://github.com/austinvaness/LightController/wiki/Debug-Input)\
+&emsp; [Animation Syntax](https://github.com/austinvaness/LightController/wiki/Animation-Syntax)\
+&emsp; [Intensity Syntax](https://github.com/austinvaness/LightController/wiki/Intensity-Syntax)\
 [BACnet](https://github.com/austinvaness/LightController/wiki/BACnet)
