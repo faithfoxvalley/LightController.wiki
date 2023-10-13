@@ -12,3 +12,14 @@
 ```
 
 **Do not use animated_input and propresenter_input at the same time in the same scene**
+
+# Global Settings
+The following settings must be configured in order to use ProPresenter inputs:
+```yml
+# ProPresenter settings
+pro:
+  # IP and port from ProPresenter network settings in this form: http://ip-address:port/v1/
+  api_url: 
+  # Path to the media assets folder, usually located in the Documents folder
+  media_assets_path: 
+```
