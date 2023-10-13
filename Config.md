@@ -53,3 +53,4 @@ Possible inputs:
 - [ProPresenter Input](https://github.com/austinvaness/LightController/wiki/ProPresenter-Input)
 - [Animated Input](https://github.com/austinvaness/LightController/wiki/Animated-Input)
 - [Debug Input](https://github.com/austinvaness/LightController/wiki/Debug-Input)
+See the [BACnet page](https://github.com/austinvaness/LightController/wiki/BACnet) for more information on using BACnet
