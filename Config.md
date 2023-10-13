@@ -1,4 +1,4 @@
-# General Settings
+## General Settings
 
 ```yml
 # Name of the MIDI device, or blank to pick the first one
@@ -9,9 +9,25 @@ default_scene: Scene
 default_transition_time: 1
 ```
 
-# Scene Settings
+## DMX Settings
 
-Scenes are used to store lighting configurations. 
+This is where you can configure the devices that are on your DMX network. Only one universe is supported at this time.
+```yml
+## DMX settings
+dmx:
+  # The index of the DMX device to use, starting at 0
+  dmx_device: 0
+  # List of all light fixture profiles
+  fixtures:
+  # List of all light fixture addresses
+  addresses:
+```
+See the [fixtures page](https://github.com/austinvaness/LightController/wiki/Fixtures) for how to configure profiles and addresses
+
+
+## Scenes
+
+Scenes are used to store lighting configurations, and only one can be active at the same time. Each scene has a collection of inputs that determine what color and intensity the lights will be. Each input can only be assigned to one fixture.
 ```yml
 # List of lighting scenes
 scenes:
@@ -31,7 +47,3 @@ scenes:
   # The scene input list
   inputs:
 ```
-
-## Scene Inputs
-
-See the sidebar
