@@ -47,3 +47,9 @@ scenes:
   # The scene input list
   inputs:
 ```
+Possible inputs:
+- [Color Input](https://github.com/austinvaness/LightController/wiki/Color-Input)
+- [Gradient Input](https://github.com/austinvaness/LightController/wiki/Gradient-Input)
+- [ProPresenter Input](https://github.com/austinvaness/LightController/wiki/ProPresenter-Input)
+- [Animated Input](https://github.com/austinvaness/LightController/wiki/Animated-Input)
+- [Debug Input](https://github.com/austinvaness/LightController/wiki/Debug-Input)
