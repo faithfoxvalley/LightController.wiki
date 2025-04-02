@@ -30,7 +30,7 @@
     delay_animation: 13,14;12,15;11,16;10,17;9,18;8,19;7,20
     # The length of the delay between the first fixture and the last fixture
     delay_length: 0.6
-    # Alternative to delay_length; sets the animation scale so that the specified number of whole loops can be seen at once
+    # Alternative to delay_length, sets the animation scale so that the specified number of whole loops can be seen at once
     delay_scale:
     fixture_ids: 7-20
     intensity: 90%
